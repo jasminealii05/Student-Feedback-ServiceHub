@@ -66,6 +66,20 @@ Administrators review submitted feedback and update its status to Pending, In Pr
 
    `http://localhost:3000/login.html`
 
+### Admin Account Setup
+
+To create an administrator account, configure the following environment variables in the `.env` file:
+```env
+ADMIN_NAME=Admin
+ADMIN_EMAIL=admin@example.com
+ADMIN_PASSWORD=your_admin_password
+```
+
+Then run:
+```bash
+node backend/create-admin.js
+```
+
 ## 6. Database
 The application uses SQLite to store:
 - User accounts.
@@ -97,3 +111,13 @@ Passwords are hashed using bcrypt before being stored.
 **Course:** CSE362c / CSE5531  
 **Semester:** Fall 2026  
 **Project:** Student Feedback ServiceHub
+
+## 10. Project Evidence
+
+The evidence folder contains screenshots and test results for:
+
+- User interface
+- HTTP requests and responses
+- Input validation
+- Security and authorization
+- Quality testing and defect diagnosis
