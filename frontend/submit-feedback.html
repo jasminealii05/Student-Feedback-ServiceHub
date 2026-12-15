@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Submit Feedback | Student Feedback ServiceHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Feedback ServiceHub</h1>
+
+        <nav>
+            <a href="student-dashboard.html">Dashboard</a>
+            <a href="submit-feedback.html" class="active-link">Submit Feedback</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </header>
+
+    <main class="submit-page">
+
+        <div class="page-heading">
+            <span class="page-label">STUDENT SERVICES</span>
+            <h2>Share Your Feedback</h2>
+            <p>Your voice matters. Help us improve your university experience.</p>
+        </div>
+
+        <div class="form-layout">
+
+            <section class="form-card">
+
+                <div class="form-card-heading">
+                    <h3>Feedback Details</h3>
+                    <p>Please complete the information below.</p>
+                </div>
+
+                <form id="feedbackForm">
+
+                    <div class="form-group">
+                        <label for="title">Feedback Title</label>
+                        <input
+                            type="text"
+                            id="title"
+                            placeholder="e.g. Classroom Equipment"
+                            maxlength="100"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="category">Category</label>
+                        <select id="category" required>
+                            <option value="">Choose a category</option>
+                            <option value="Course">Course</option>
+                            <option value="Facilities">Facilities</option>
+                            <option value="Staff">Staff</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="description">Description</label>
+                        <textarea
+                            id="description"
+                            placeholder="Tell us more about your experience or suggestion..."
+                            rows="6"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rating">Overall Rating <span>(Optional)</span></label>
+                        <select id="rating">
+                            <option value="">Choose a rating</option>
+                            <option value="1">1 - Poor</option>
+                            <option value="2">2 - Fair</option>
+                            <option value="3">3 - Good</option>
+                            <option value="4">4 - Very Good</option>
+                            <option value="5">5 - Excellent</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        Submit Feedback
+                    </button>
+
+                </form>
+
+                <p id="message" role="status" aria-live="polite"></p>
+
+                <a class="back-link" href="student-dashboard.html">
+                    ← Back to Dashboard
+                </a>
+
+            </section>
+
+            <aside class="feedback-info">
+                <div class="info-icon">✦</div>
+                <h3>Your Feedback Makes a Difference</h3>
+                <p>
+                    Every suggestion and comment helps us create
+                    a better learning environment for everyone.
+                </p>
+
+                <div class="info-point">
+                    <span>01</span>
+                    <p>Share your experience honestly.</p>
+                </div>
+
+                <div class="info-point">
+                    <span>02</span>
+                    <p>Choose the category that fits your feedback.</p>
+                </div>
+
+                <div class="info-point">
+                    <span>03</span>
+                    <p>Track your feedback from your dashboard.</p>
+                </div>
+            </aside>
+
+        </div>
+
+    </main>
+
+    <script src="js/submit-feedback.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Student Feedback ServiceHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+
+    <main class="auth-layout">
+
+        <section class="auth-welcome">
+            <div class="welcome-logo">✦</div>
+
+            <h1>Student Feedback ServiceHub</h1>
+
+            <h2>Make Your Voice<br>Count.</h2>
+
+            <p>
+                Join our student community and help improve
+                courses, facilities, staff, and university services
+                through your valuable feedback.
+            </p>
+
+            <div class="welcome-decoration">
+                <span>Share</span>
+                <span>Improve</span>
+                <span>Connect</span>
+            </div>
+        </section>
+
+        <section class="auth-form-section">
+
+            <div class="auth-form-card">
+
+                <div class="auth-heading">
+                    <span class="page-label">GET STARTED</span>
+                    <h2>Create Account</h2>
+                    <p>Fill in your details to join the platform.</p>
+                </div>
+
+                <form id="registerForm">
+
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">University Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="name@university.edu"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Create a password"
+                            minlength="6"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        Create My Account
+                    </button>
+
+                </form>
+
+                <p id="message" role="status" aria-live="polite"></p>
+
+                <p class="auth-switch">
+                    Already have an account?
+                    <a href="login.html">Sign in</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/register.js"></script>
+</body>
+</html>
+

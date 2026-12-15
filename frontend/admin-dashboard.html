@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Student Feedback ServiceHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Feedback ServiceHub</h1>
+
+        <nav>
+            <a href="admin-dashboard.html" class="active-link">
+                Dashboard
+            </a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </header>
+
+    <main class="admin-dashboard">
+
+        <!-- Welcome Section -->
+        <section class="dashboard-welcome">
+            <div>
+                <span class="page-label">ADMINISTRATION PORTAL</span>
+                <h2>Welcome, Administrator!</h2>
+                <p>
+                    Manage student feedback, review submissions,
+                    and monitor their progress.
+                </p>
+            </div>
+
+            <div class="welcome-icon">✦</div>
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats-container">
+
+            <div class="stat-card">
+                <div class="stat-icon total-icon">▤</div>
+                <h3>Total Feedback</h3>
+                <p id="totalCount">0</p>
+                <span>All submissions</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon pending-icon">◷</div>
+                <h3>Pending</h3>
+                <p id="pendingCount">0</p>
+                <span>Awaiting review</span>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon resolved-icon">✓</div>
+                <h3>Resolved</h3>
+                <p id="resolvedCount">0</p>
+                <span>Successfully completed</span>
+            </div>
+
+        </section>
+
+        <!-- Feedback Management -->
+        <section class="management-section">
+
+            <div class="management-heading">
+                <div>
+                    <span class="page-label">FEEDBACK MANAGEMENT</span>
+                    <h2>Student Submissions</h2>
+                    <p>Review feedback and update its status.</p>
+                </div>
+
+                
+<div class="filter-container">
+    <label for="statusFilter">Filter by Status</label>
+    <select id="statusFilter">
+        <option value="all">All Statuses</option>
+        <option value="Pending">Pending</option>
+        <option value="In Progress">In Progress</option>
+        <option value="Resolved">Resolved</option>
+    </select>
+</div>
+
+<div class="search-container">
+    <label for="searchInput">Search Feedback</label>
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search by title, student, or description..."
+    >
+
+    <button type="button" id="clearSearchBtn">
+        Clear Search
+    </button>
+</div>
+
+
+            <div id="feedbackList">
+                <p>Loading feedback...</p>
+            </div>
+
+        </section>
+
+        <p id="message" role="status" aria-live="polite"></p>
+
+    </main>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>
+

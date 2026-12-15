@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Student Feedback ServiceHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+
+    <main class="auth-layout">
+
+        <section class="auth-welcome">
+            <div class="welcome-logo">✦</div>
+
+            <h1>Student Feedback ServiceHub</h1>
+
+            <h2>Your Voice.<br>Your University.<br>Your Impact.</h2>
+
+            <p>
+                A platform where students can share their experiences,
+                submit feedback, and help make university life better.
+            </p>
+
+            <div class="welcome-decoration">
+                <span>Share</span>
+                <span>Improve</span>
+                <span>Connect</span>
+            </div>
+        </section>
+
+        <section class="auth-form-section">
+
+            <div class="auth-form-card">
+
+                <div class="auth-heading">
+                    <span class="page-label">WELCOME BACK</span>
+                    <h2>Sign In</h2>
+                    <p>Enter your details to access your account.</p>
+                </div>
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+                        <label for="email">University Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="name@university.edu"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        Login to Your Account
+                    </button>
+
+                </form>
+
+                <p id="message" role="status" aria-live="polite"></p>
+
+                <p class="auth-switch">
+                    Don't have an account?
+                    <a href="register.html">Create an account</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Feedback ServiceHub</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Feedback ServiceHub</h1>
+        <nav>
+            <a href="student-dashboard.html">Dashboard</a>
+            <a href="submit-feedback.html">Submit Feedback</a>
+            <button id="logoutBtn">Logout</button>
+        </nav>
+    </header>
+
+    <main class="dashboard-container">
+       <h2>Welcome, Student!</h2>
+<p>View your feedback, track its progress, and share your experience with us.</p>
+
+<div class="stats-container">
+    <div class="stat-card">
+        <h3>Total Feedback</h3>
+        <p id="totalCount">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Pending</h3>
+        <p id="pendingCount">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Resolved</h3>
+        <p id="resolvedCount">0</p>
+    </div>
+</div>
+
+        <a class="main-button" href="submit-feedback.html">
+            + Submit New Feedback
+        </a>
+
+        <section>
+            <h2>My Feedback</h2>
+
+            <div class="filter-container">
+                <div class="search-container">
+    <label for="studentSearchInput">Search My Feedback</label>
+    <input
+        type="text"
+        id="studentSearchInput"
+        placeholder="Search by title, category, or description..."
+    >
+</div>
+                <label for="statusFilter">Filter by Status:</label>
+                <select id="statusFilter">
+                    <option value="all">All Statuses</option>
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Resolved">Resolved</option>
+                </select>
+            </div>
+
+            <div id="feedbackList">
+                <p>Loading feedback...</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/student.js"></script>
+</body>
+</html>
