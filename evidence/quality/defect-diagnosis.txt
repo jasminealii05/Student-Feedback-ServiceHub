@@ -1,0 +1,9 @@
+Defect: Delete request returned 404 Not Found.
+
+Cause: An old Node.js server process was occupying port 3000.
+
+Investigation: Checked the registered routes and used netstat to identify the process occupying port 3000.
+
+Solution: Terminated the old process and restarted the server.
+
+Result: The DELETE request worked successfully.
